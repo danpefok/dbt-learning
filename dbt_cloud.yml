@@ -1,0 +1,14 @@
+version: "1"
+context:
+  active-host: "xh313.us1.dbt.com"
+  active-project: "70471823526503"
+projects:
+  - project-name: "Analytics-101"
+    project-id: "70471823526503"
+    account-name: "DITS"
+    account-id: "70471823510684"
+    account-host: "xh313.us1.dbt.com"
+    token-name: "cloud-cli-4ff2"
+    token-value: "dbtu_B_zQo8YtDyl87RR52hXsz60IeGro304SCbR4I-5qypA7k4nFqU"
+
+
